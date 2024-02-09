@@ -1,10 +1,10 @@
 # Animagine で画像を生成する
 
-執筆中
+Animagine XL 3.0 はイラスト表現に強い SDXL モデルです。  
+まずは手順に沿ってサンプル画像を生成してみましょう。
 
-Stable Diffusion web UI の基本的な使い方については、Web にある大量の情報から最近更新された記事を参考にしてください。
 
-![style](./SdxlWebUi/setup/doc/style.png)
+
 
 1. 画面右側の `生成ボタン` の下にあるスタイル選択欄で `Animagine Sample:` で始まる Animagine 公式サンプルか、`Animagine SFW Gacha` を選択します。
 2. すぐ上の `クリップボードボタン` で左側のプロンプト欄にスタイルが適用されます。
