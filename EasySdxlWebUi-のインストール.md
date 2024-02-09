@@ -13,6 +13,8 @@
 
 インストールが完了したら、[Animagine で最初の画像生成](Animagine-%E3%81%A7%E6%9C%80%E5%88%9D%E3%81%AE%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90) に進みます。
 
+forge版でなくAUTOMATIC1111版を先にインストールしたい場合は [Install-EasySdxlWebUi-a1111.bat](https://github.com/Zuntan03/EasySdxlWebUi/raw/main/SdxlWebUi/setup/Install-EasySdxlWebUi-a1111.bat) でインストールします。  
+
 # トラブルシューティング
 
 - アバストなどのウィルスチェックソフトが有効だと、インストールに失敗する場合があります。
