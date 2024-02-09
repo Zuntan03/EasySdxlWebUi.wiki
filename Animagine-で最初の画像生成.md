@@ -2,7 +2,7 @@ Animagine XL 3.0 はイラスト表現に強い SDXL モデルです。
 まずは手順に沿ってサンプル画像を生成してみましょう。
 
 1. ![AFG-Setting](https://github.com/Zuntan03/EasySdxlWebUi/assets/121656336/1931f2a3-8038-4cf0-a765-61d90ef3343b)
-
+1. ![Setting](./img/AFG/Setting.png)
 
 1. 画面右側の `生成ボタン` の下にあるスタイル選択欄で `Animagine Sample:` で始まる Animagine 公式サンプルか、`Animagine SFW Gacha` を選択します。
 2. すぐ上の `クリップボードボタン` で左側のプロンプト欄にスタイルが適用されます。
