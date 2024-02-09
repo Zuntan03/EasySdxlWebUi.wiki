@@ -1,9 +1,7 @@
-# Animagine で画像を生成する
-
 Animagine XL 3.0 はイラスト表現に強い SDXL モデルです。  
 まずは手順に沿ってサンプル画像を生成してみましょう。
 
-
+1. ![AFG-Setting](https://github.com/Zuntan03/EasySdxlWebUi/assets/121656336/1931f2a3-8038-4cf0-a765-61d90ef3343b)
 
 
 1. 画面右側の `生成ボタン` の下にあるスタイル選択欄で `Animagine Sample:` で始まる Animagine 公式サンプルか、`Animagine SFW Gacha` を選択します。
@@ -17,6 +15,7 @@ Animagine XL 3.0 はイラスト表現に強い SDXL モデルです。
 
 プロンプトへの応答性が高まった影響か、ランダムなガチャプロンプトで絵が崩れやすい印象です。  
 が、当たりの破壊力も高まっています。
+
 
 Geforce RTX 3060 12GB にて、アップスケールと ADetailer 込みで 25秒程度で生成できています。  
 生成時間が長い場合は `NVIDIA コントロール パネル` で `CUDA - Sysmem Fall Back Policy` を `Prefer No Sysmem Fallback` にする ([日本語記事](https://news.mynavi.jp/article/20231101-2808224/), [公式英語サポート](https://nvidia.custhelp.com/app/answers/detail/a_id/5490/~/system-memory-fallback-for-stable-diffusion)) ことで、改善する可能性があります。
