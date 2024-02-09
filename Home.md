@@ -1,2 +1,3 @@
-EasySdxlWebUi の Wiki です。  
-右側のツリー表示からページを選択してください。
+EasySdxlWebUi の Wiki です。
+
+右側のページツリーから表示したいページを選んでください。
