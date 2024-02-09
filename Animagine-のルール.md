@@ -1,4 +1,4 @@
-[Animagine 公式](https://cagliostrolab.net/posts/animagine-xl-v3-release) で紹介されているルールです。  
+[Animagine 公式](https://cagliostrolab.net/posts/animagine-xl-v3-release) で紹介されているルールを SdxlWebUi 向けに調整したものです。  
 
 ## プロンプトのルール
 
@@ -13,6 +13,10 @@
 	- NSFW の場合は `nsfw` や `rating: sensitive` と共にプロンプト前半に入れてもよいかもしれません。
 - ネガティブプロンプトには `lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, artist name` を指定します。
 	- SWF の場合は先頭に `nsfw` や `rating: sensitive` を追加します。
+
+Bing Copilotに `https://cagliostrolab.net/posts/animagine-xl-v3-release のルールを守って、～のプロンプトをX種類用意してください。` なんてことも。
+
+![Bing](./img/ARL/Bing.png)
 
 ## パラメータのルール
 
