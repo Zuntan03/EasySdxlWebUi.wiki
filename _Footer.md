@@ -1,1 +1,0 @@
-[EasySdxlWebUi](https://github.com/Zuntan03/EasySdxlWebUi) の [ドキュメント](https://github.com/Zuntan03/EasySdxlWebUi/wiki) です。
