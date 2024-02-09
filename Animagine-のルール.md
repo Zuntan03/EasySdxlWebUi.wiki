@@ -1,0 +1,1 @@
+Animagine のルール
