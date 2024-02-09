@@ -1,1 +1,1 @@
-[EasySdxlWebUi](https://github.com/Zuntan03/EasySdxlWebUi) [Wiki Home](https://github.com/Zuntan03/EasySdxlWebUi/wiki)
+[EasySdxlWebUi](https://github.com/Zuntan03/EasySdxlWebUi) の [ドキュメント](https://github.com/Zuntan03/EasySdxlWebUi/wiki) です。
