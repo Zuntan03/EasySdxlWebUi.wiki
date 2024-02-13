@@ -42,6 +42,10 @@ EasySdxlWebUi 本体のフォルダです。
 	forge と a1111 の `embeddings/` にシンボリックリンクします。
 - `Lora/`: Lora を置くフォルダです。  
 	forge と a1111 の `models/Lora/` にシンボリックリンクします。
+	- ダウンロード済みの LoRA はお好みのサブフォルダに移動して分類できます。
+- `Model/`: モデルを置くフォルダです。  
+	forge と a1111 の `models/Stable-diffusion/` にシンボリックリンクします。
+	- ダウンロード済みのモデルはお好みのサブフォルダに移動して分類できます。
 - `setup/`: EasySdxlWebUi のソースコードやリソースやライブラリがあるフォルダです。  
 通常の利用の範囲ではアクセスする必要はありませんが、重要なファイルのみ紹介します。
 	- `res/(ui-)config-(forge|a1111).json`: EasySdxlWebUi の更新時にマージする、EasySdxlWebUi の設定ファイルです。
