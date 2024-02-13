@@ -76,7 +76,7 @@ EasySdxlWebUi 本体のフォルダです。
 インストール後に様々なファイルを追加でダウンロードするためのフォルダです。  
 ダウンロード用の bat ファイルは、実行時にダウンロード元の Web ページを開きますので、ご確認ください。
 
-ダウンロード後のモデルや LoRA のファイルは、サブフォルダに移動することができます。
+**ダウンロード後のモデルや LoRA のファイルは、お好みのサブフォルダに移動して分類することができます。**
 
 - `ControlNet/lllyasviel-sd_control_collection.bat`: [`lllyasviel/sd_control_collection`](https://huggingface.co/lllyasviel/sd_control_collection) から SDXL 用の ControlNet モデルをすべて `SdxlWebUi/ControlNet/` にダウンロードします。
 - `Forge/Zero123.bat`: forge の `Z123` タブから利用できる、[Stable Zero123](https://huggingface.co/stabilityai/stable-zero123) モデルを `SdxlWebUi/stable-diffusion-webui-forge/models/z123/` にダウンロードします。
