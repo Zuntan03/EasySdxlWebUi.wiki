@@ -67,7 +67,7 @@ EasySdxlWebUi 本体のフォルダです。
 	a1111 のアップデート後に不具合が発生した場合に削除します。
 - `venv-forge/`: forge 用の Python 仮想環境です。  
 	forge のアップデート後に不具合が発生した場合に削除します。
-- `Wildcard・`: プロンプトをランダムに選択する [sd-dynamic-prompts](https://github.com/adieyal/sd-dynamic-prompts) のワイルドカードファイル（選択肢ファイル）を置くフォルダです。
+- `Wildcard/`: プロンプトをランダムに選択する [sd-dynamic-prompts](https://github.com/adieyal/sd-dynamic-prompts) のワイルドカードファイル（選択肢ファイル）を置くフォルダです。
 	forge と a1111 の `extensions/sd-dynamic-prompts/wildcards/` にシンボリックリンクします。
 - `(ui-)config.json`: forge と a1111 の `(ui-)config.json` にマージするユーザー用の設定ファイルです。
 	- forge と a1111 に同じ設定を適用したり、環境を再構築しても設定を残せたり、EasySdxlWebUi による設定を上書きしたりできます。
