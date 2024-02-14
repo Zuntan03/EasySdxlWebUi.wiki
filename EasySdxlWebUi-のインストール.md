@@ -16,13 +16,13 @@
 
 forge版でなくAUTOMATIC1111版を先にインストールしたい場合は [Install-EasySdxlWebUi-a1111.bat](https://github.com/Zuntan03/EasySdxlWebUi/raw/main/SdxlWebUi/setup/Install-EasySdxlWebUi-a1111.bat) でインストールします。  
 
-# Stable Diffusion Web UI をすでにご利用の方
+# すでにご利用中の Stable Diffusion Web UI からモデルや LoRA などを共有する
 
 Stable Diffusion Web UI をすでにご利用の方は、モデルや LoRA などを既存の環境から共有することができます。  
 
 `SdxlWebUi/` の各リソースフォルダにある `Link-Drag&DropFolder.bat` に、既存の環境のリソースフォルダをドラッグ＆ドロップすることで、シンボリックリンクを貼ってモデルや LoRA などを共有します。
 
-|`Link-Drag&DropFolder.bat` のある<br>`SdxlWebUi/` のフォルダ|ドラッグ＆ドロップする<br>既存 Web UI 環境のフォルダ|
+|`Link-Drag&DropFolder.bat` のある<br>`SdxlWebUi/` のフォルダ|bat にドラッグ＆ドロップする<br>既存 Web UI 環境のフォルダ|
 |--:|:--|
 |`Model/`|`models/Stable-diffusion/`|
 |`Lora/`|`models/Lora/`|
