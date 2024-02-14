@@ -30,9 +30,10 @@ EasySdxlWebUi は Stable Diffusion Web UI のインストールと初期設定�
 ### SdxlWebUi フォルダ
 
 EasySdxlWebUi 本体のフォルダです。  
-モデルや LoRA などの各リソースフォルダにある `Link-Drag&DropFolder.bat` に、既存の Stable Diffusion Web UI 環境の各リソースフォルダをドラッグ＆ドロップすると、既存環境のフォルダからシンボリックリンクを貼ってリソースを共有できます。
 
-`config.json` や `ui-config.json` といった設定ファイルのマージは、記載の項目のみを上書きし、他の項目は元のまま残します。
+**モデルや LoRA などの各リソースフォルダにある `Link-Drag&DropFolder.bat` に、既存の Stable Diffusion Web UI 環境の各リソースフォルダをドラッグ＆ドロップすると、既存環境のフォルダからシンボリックリンクを貼ってリソースを共有できます。**
+
+`config.json` や `ui-config.json` といった設定ファイルのマージは、**記載の項目のみを上書きし、他の項目は元のまま残します。**
 
 - `ControlNet/`: ControlNet のモデルを置くフォルダです。  
 	forge と a1111 の `models/ControlNet/` にシンボリックリンクします。
