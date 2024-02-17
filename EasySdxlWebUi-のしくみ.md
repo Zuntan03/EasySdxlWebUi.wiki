@@ -59,6 +59,8 @@ EasySdxlWebUi 本体のフォルダです。
 	- EasySdxlWebUi による設定共有に対応していない a1111 への変更は、このフォルダ内を直接変更します。
 - `stable-diffusion-webui-forge/`: [lllyasviel/stable-diffusion-webui-forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) のフォルダです。
 	- EasySdxlWebUi による設定共有に対応していない forge への変更は、このフォルダ内を直接変更します。
+- `TaggerDeepDanbooru/`: DeepDanbooru 形式のタグ付けモデルを置くフォルダです。
+- `TaggerOnnx/`: ONNX 形式のタグ付けモデルを置くフォルダです。
 - `Upscaler/`: ESRGAN によるアップスケーラを置くフォルダです。  
 	forge と a1111 の `models/ESRGAN/` にシンボリックリンクします。
 - `Vae/`: VAE を置くフォルダです。  
@@ -86,7 +88,7 @@ EasySdxlWebUi 本体のフォルダです。
 	- SdxlWebUi の `Civitai Helper` タブで `Scan Models for Civitai` の `Scan` をすると、`Checkpoints` でアイコンが表示されます。  
 	![](./img/SKM/ModelIcon.png)
 
-## その他の仕様
+<!-- ## その他の仕様
 
 ### styles.csv の同期
 
@@ -94,4 +96,4 @@ forge や a1111 を起動時にもう一方の環境で `SdxlWebUi/stable-diffus
 これにより forge と a1111 で同じ `styles.csv` をシームレスに利用できます。
 
 ただし、現バージョンの EasySdxlWebUi は `styles.csv` を作成しません。  
-ユーザー側で `styles.csv` をご自由に利用ください。
+ユーザー側で `styles.csv` をご自由に利用ください。 -->
