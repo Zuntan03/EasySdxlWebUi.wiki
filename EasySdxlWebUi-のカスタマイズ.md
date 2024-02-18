@@ -51,9 +51,9 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
 ## `設定` タブの変更を残す
 
 `設定` タブの一部の設定項目は、SdxlWebUi の更新時にリセットされます。  
-リセット内容は `SdxlWebUi/setup/res/config-(forge|a1111).json` です。  
+リセットされる項目は `SdxlWebUi/setup/res/config-(forge|a1111).json` で確認できます。
 
-**`SdxlWebUi/config.json` に設定を書き加えると、リセット内容を上書きしたり、forge と a1111 で共通の設定を使用したり、環境のリセット時に設定を残せたりします。**
+**`SdxlWebUi/config.json` に設定を書き加えると、リセット項目をさらに上書きしたり、forge と a1111 で共通の設定を使用したり、環境のリセット時に設定を残せたりします。**
 
 日本語化を止めるには、`SdxlWebUi/config.json` に次の行を挿入します。
 
