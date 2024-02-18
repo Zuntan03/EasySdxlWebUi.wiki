@@ -24,7 +24,7 @@ bat でダウンロードできる LoRA 集
 - [PonyXL Notes](https://rentry.org/ponyxl_loras_n_stuff)
 
 ## Civitai からモデルや LoRA を追加
-https://huggingface.co/nashikone/iroiroLoRA/blob/main/PonyDiffusionV6XL/ponyDiffusionV6XL_LoRAReadme%20.txt
+
 ### Civitai Helper への API キーの登録
 
 多くのモデルや LoRA が集まる [Civitai](https://civitai.com/) ではログインしないとダウンロードできないモノが増えており、これらを Civitai Helper で扱うために API キーの登録が必要になります。  
