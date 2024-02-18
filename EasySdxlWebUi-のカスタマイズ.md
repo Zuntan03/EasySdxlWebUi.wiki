@@ -63,7 +63,7 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
 
 ### `config.json` の変更差分で項目と設定値を調べる
 
-次の手順で `config.json` の変更差分から `SdxlWebUi/config.json` に挿入する項目と設定値を簡単に調べられます。
+次の手順で `config.json` の変更差分から、`SdxlWebUi/config.json` に挿入する項目と設定値を簡単に調べられます。
 
 1. `設定` タブの `設定を適用` で、`SdxlWebUi/stable-diffusion-webui(-forge)/config.json` を保存する。
 1. 保存した `SdxlWebUi/stable-diffusion-webui(-forge)/config.json` をエクスプローラでコピー(Ctrl + C, Ctrl + V) する。
