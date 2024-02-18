@@ -33,7 +33,7 @@ EasySdxlWebUi 本体のフォルダです。
 
 **モデルや LoRA などの各リソースフォルダにある `Link-Drag&DropFolder.bat` に、既存の Stable Diffusion Web UI 環境の各リソースフォルダをドラッグ＆ドロップすると、既存環境のフォルダからシンボリックリンクを貼ってリソースを共有できます。**
 
-**リンク後のフォルダ名が長く UI の表示欄に収まらない場合（例: `Model/Stable-diffusion/`）は、リンクしたフォルダ名をリネームすると短かくできます。（例: `Model/Stable-diffusion/` > `Model/S/`）**
+**リンク後のフォルダ名が長く UI の表示欄に収まらない場合（例: `Model/Stable-diffusion/`）は、リンクしたフォルダ名をリネームで短縮できます。（例: `Model/Stable-diffusion/` → `Model/S/`）**
 
 `config.json` や `ui-config.json` といった設定ファイルのマージは、**記載の項目のみを上書きし、他の項目は元のまま残します。**
 
