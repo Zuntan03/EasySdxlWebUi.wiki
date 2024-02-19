@@ -96,3 +96,4 @@ LoRA 作者
 - [kusikatu](https://civitai.com/user/kusikatu/models?sort=Most+Downloaded&period=Month)
 - [doll774](https://civitai.com/user/doll774/models?sort=Most+Downloaded&period=Month)
 - [K4gtuTi](https://civitai.com/user/K4gtuTi/models?sort=Most+Downloaded&period=Month)
+- [am7coffeelove](https://civitai.com/user/am7coffeelove/models?sort=Most+Downloaded&period=Month)
