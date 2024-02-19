@@ -84,6 +84,10 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 - [ChacolMixXL](https://civitai.com/models/299870)
 - [NetaAniRealistic_Mix_XL](https://civitai.com/models/294938)
 
+LoRA
+
+- [Styles for Pony Diffusion V6 XL (Not Artists styles)](https://civitai.com/models/264290)
+
 LoRA 作者
 
 - [ayasesuki](https://civitai.com/user/ayasesuki/models?sort=Most+Downloaded&period=Month)
