@@ -59,8 +59,10 @@ EasySdxlWebUi 本体のフォルダです。
 	- `Setup-SdxlWebUi-Resource.bat`: 初回インストール時にのみダウンロードされるリソースを、再ダウンロードできます。
 - `stable-diffusion-webui/`: [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) のフォルダです。
 	- EasySdxlWebUi による設定共有に対応していない a1111 への変更は、このフォルダ内を直接変更します。
+	- このフォルダを削除して `SdxlWebUi-Update-a1111.bat` を実行すると、a1111 を再インストールできます。
 - `stable-diffusion-webui-forge/`: [lllyasviel/stable-diffusion-webui-forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) のフォルダです。
 	- EasySdxlWebUi による設定共有に対応していない forge への変更は、このフォルダ内を直接変更します。
+	- このフォルダを削除して `SdxlWebUi-Update-forge.bat` を実行すると、forge を再インストールできます。
 - `TaggerDeepDanbooru/`: DeepDanbooru 形式のタグ付けモデルを置くフォルダです。
 - `TaggerOnnx/`: ONNX 形式のタグ付けモデルを置くフォルダです。
 - `Upscaler/`: ESRGAN によるアップスケーラを置くフォルダです。  
