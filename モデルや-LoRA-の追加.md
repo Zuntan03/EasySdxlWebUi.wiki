@@ -83,6 +83,7 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 - [AutismMix_pony](https://civitai.com/models/288584)
 - [ChacolMixXL](https://civitai.com/models/299870)
 - [NetaAniRealistic_Mix_XL](https://civitai.com/models/294938)
+- [AnimaVivid](https://civitai.com/models/309248)
 
 LoRA
 
