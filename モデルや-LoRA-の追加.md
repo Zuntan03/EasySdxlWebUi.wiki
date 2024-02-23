@@ -86,6 +86,7 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 - [AnimaVivid](https://civitai.com/models/309248)
 - [Pony Diffusion for Anime](https://civitai.com/models/315596)
 - [MomoiroPony](https://civitai.com/models/316882)
+- [Chenkin Anime Hotbaby](https://civitai.com/models/317792)
 
 LoRA
 
