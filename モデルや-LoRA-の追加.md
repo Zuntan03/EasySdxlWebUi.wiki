@@ -96,7 +96,6 @@ LoRA 作者
 - [ayasesuki](https://civitai.com/user/ayasesuki/models?sort=Most+Downloaded&period=Month)
 - [yanaginaginagi872](https://civitai.com/user/yanaginaginagi872/models?sort=Most+Downloaded&period=Month)
 - [RedRayz](https://civitai.com/user/RedRayz/models?sort=Most+Downloaded&period=Month)
-- [yanaginaginagi872](https://civitai.com/user/yanaginaginagi872/models?sort=Most+Downloaded&period=Month)
 - [nuko_masshigura](https://civitai.com/user/nuko_masshigura/models?sort=Most+Downloaded&period=Month)
 - [kusikatu](https://civitai.com/user/kusikatu/models?sort=Most+Downloaded&period=Month)
 - [doll774](https://civitai.com/user/doll774/models?sort=Most+Downloaded&period=Month)
