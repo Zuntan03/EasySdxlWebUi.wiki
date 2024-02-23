@@ -84,6 +84,8 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 - [ChacolMixXL](https://civitai.com/models/299870)
 - [NetaAniRealistic_Mix_XL](https://civitai.com/models/294938)
 - [AnimaVivid](https://civitai.com/models/309248)
+- [Pony Diffusion for Anime](https://civitai.com/models/315596)
+- [MomoiroPony](https://civitai.com/models/316882)
 
 LoRA
 
@@ -94,6 +96,8 @@ LoRA 作者
 - [ayasesuki](https://civitai.com/user/ayasesuki/models?sort=Most+Downloaded&period=Month)
 - [yanaginaginagi872](https://civitai.com/user/yanaginaginagi872/models?sort=Most+Downloaded&period=Month)
 - [RedRayz](https://civitai.com/user/RedRayz/models?sort=Most+Downloaded&period=Month)
+- [yanaginaginagi872](https://civitai.com/user/yanaginaginagi872/models?sort=Most+Downloaded&period=Month)
+- [nuko_masshigura](https://civitai.com/user/nuko_masshigura/models?sort=Most+Downloaded&period=Month)
 - [kusikatu](https://civitai.com/user/kusikatu/models?sort=Most+Downloaded&period=Month)
 - [doll774](https://civitai.com/user/doll774/models?sort=Most+Downloaded&period=Month)
 - [K4gtuTi](https://civitai.com/user/K4gtuTi/models?sort=Most+Downloaded&period=Month)
