@@ -1,4 +1,4 @@
-[Platさん](https://twitter.com/p1atdev_art)の [Danbooru Tags Upsampler](https://github.com/p1atdev/sd-danbooru-tags-upsampler) 拡張機能はプロンプト生成専用の言語モデルにより、簡単に高品質なプロンプトでガチャれます。
+[Platさん](https://twitter.com/p1atdev_art) の [Danbooru Tags Upsampler](https://github.com/p1atdev/sd-danbooru-tags-upsampler) はプロンプト生成専用の言語モデルにより、とても簡単に高品質なプロンプトでガチャれます。
 
 拡張機能の公式の解説は『[SDWebUI上でDanbooruタグを自動生成したい！「sd-danbooru-tags-upsampler」の紹介](https://note.com/nyoplat/n/n2a7d09f07abf)』を、プロンプト生成専用の言語モデルについては『[プロンプトは考えたくないけど画像生成がしたい！](https://zenn.dev/platina/articles/ea6a60f0ad69d0)』を参照ください。
 
