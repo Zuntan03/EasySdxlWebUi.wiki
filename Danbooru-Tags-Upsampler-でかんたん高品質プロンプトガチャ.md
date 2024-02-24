@@ -40,9 +40,6 @@ EasyPromptSelector の Animagine と Pony のタグセットに `rating:explicit
 
 ![](./img/DTUG/TagUpsampleNsfw.png)
 
-`rating:explicit` と `nsfw` を両方入力するとエラーになる [不具合](https://github.com/p1atdev/sd-danbooru-tags-upsampler/issues/4) がありますので、ご注意ください。
-
-
 ## 起動時の設定を変更する
 
 `SdWebUi/ui-config.json` に次の内容を追加することで、起動時の初期値を設定できます。
@@ -57,7 +54,6 @@ EasyPromptSelector の Animagine と Pony のタグセットに `rating:explicit
 ```
 
 `Enabled` で起動時に有効かどうかを、`Ban tags` で `禁止タグ` を指定できます。  
-`txt2img` を `img2img` に書き換えた行を追加すれば、`img2img` での初期値も設定できます。
 
 ## 細かな TIPS
 
@@ -72,5 +68,5 @@ EasyPromptSelector の Animagine と Pony のタグセットに `rating:explicit
 	スタイルは矢印ボタンで適用せずに、スタイル選択欄で選択した状態のまま生成します（この状態でもスタイルは適用されます）。
 	![](./img/DTUG/Style.png)
 	- スタイルの設定例です。  
-	生成プロンプトの前に `source_anime, score_9,` を付与したり、copyright 扱いになる `megami magagine` を絵柄指定のみに使ったり、NegPip を分離したり（現仕様では括弧でも分離可能）、[不具合](https://github.com/p1atdev/sd-danbooru-tags-upsampler/issues/4)を回避したりできます。  
+	生成プロンプトの前に `source_anime, score_9,` を付与したり、copyright 扱いになる `megami magagine` を絵柄指定のみに使ったりできます。  
 	![](./img/DTUG/StyleExample.png)
