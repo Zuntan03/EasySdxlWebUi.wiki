@@ -61,6 +61,13 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
     "localization": "None",
 ```
 
+`高解像度補助` でモデルやサンプラーを指定したり、異なるプロンプトを指定する UI を表示します。
+
+```
+    "hires_fix_show_sampler": true,
+    "hires_fix_show_prompts": true,
+```
+
 ### `config.json` の変更差分で項目と設定値を調べる
 
 次の手順で `config.json` の変更差分から、`SdxlWebUi/config.json` に挿入する項目と設定値を簡単に調べられます。
