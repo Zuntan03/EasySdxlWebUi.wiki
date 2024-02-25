@@ -22,6 +22,9 @@ Stable Diffusion Web UI をすでにご利用の方は、モデルや LoRA な�
 
 `SdxlWebUi/` の各リソースフォルダにある `Link-Drag&DropFolder.bat` に、既存の環境のリソースフォルダをドラッグ＆ドロップすることで、シンボリックリンクを貼ってモデルや LoRA などを共有します。
 
+**リンク後のフォルダ名が長くて UI に表示できない場合は、リンクフォルダ名を短い名前に変更してください。**  
+例）`Model/Stable-diffusion/` > `Model/S/` や `Model/1.5`
+
 |`Link-Drag&DropFolder.bat` のある<br>`SdxlWebUi/` のフォルダ|bat にドラッグ＆ドロップする<br>既存 Web UI 環境のフォルダ|
 |--:|:--|
 |`Model/`|`models/Stable-diffusion/`|
