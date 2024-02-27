@@ -61,6 +61,18 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
     "localization": "None",
 ```
 
+画像の保存場所を変更するには以下のパスを書き換えて挿入します。
+
+```
+    "outdir_txt2img_samples": "../../output",
+    "outdir_img2img_samples": "../../output",
+    "outdir_extras_samples": "../../output",
+    "outdir_txt2img_grids": "../../output-grid",
+    "outdir_img2img_grids": "../../output-grid",
+    "outdir_save": "../../output",
+    "outdir_init_images": "../../output",
+```
+
 `高解像度補助` でモデルやサンプラーを指定したり、異なるプロンプトを指定する UI を表示します。
 
 ```
