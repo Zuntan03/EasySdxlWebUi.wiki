@@ -79,14 +79,14 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 
 モデル
 
-- [Js2Prony](https://civitai.com/models/280321)
-- [AutismMix_pony](https://civitai.com/models/288584)
-- [ChacolMixXL](https://civitai.com/models/299870)
-- [NetaAniRealistic_Mix_XL](https://civitai.com/models/294938)
-- [AnimaVivid](https://civitai.com/models/309248)
-- [Pony Diffusion for Anime](https://civitai.com/models/315596)
-- [MomoiroPony](https://civitai.com/models/316882)
-- [Chenkin Anime Hotbaby](https://civitai.com/models/317792)
+- Animagine 系
+	- [anima_pencil-XL](https://civitai.com/models/261336)
+	- [AnimaVivid](https://civitai.com/models/309248)
+
+- Pony 系
+	- [AutismMix_pony](https://civitai.com/models/288584)
+	- [Js2Prony](https://civitai.com/models/280321)
+	- [Pony Diffusion for Anime](https://civitai.com/models/315596)
 
 LoRA
 
@@ -94,11 +94,11 @@ LoRA
 
 LoRA 作者
 
-- [ayasesuki](https://civitai.com/user/ayasesuki/models?sort=Most+Downloaded&period=Month)
-- [yanaginaginagi872](https://civitai.com/user/yanaginaginagi872/models?sort=Most+Downloaded&period=Month)
-- [RedRayz](https://civitai.com/user/RedRayz/models?sort=Most+Downloaded&period=Month)
-- [nuko_masshigura](https://civitai.com/user/nuko_masshigura/models?sort=Most+Downloaded&period=Month)
-- [kusikatu](https://civitai.com/user/kusikatu/models?sort=Most+Downloaded&period=Month)
-- [doll774](https://civitai.com/user/doll774/models?sort=Most+Downloaded&period=Month)
-- [K4gtuTi](https://civitai.com/user/K4gtuTi/models?sort=Most+Downloaded&period=Month)
-- [am7coffeelove](https://civitai.com/user/am7coffeelove/models?sort=Most+Downloaded&period=Month)
+- [ayasesuki](https://civitai.com/user/ayasesuki/models?sort=Newest&period=AllTime)
+- [yanaginaginagi872](https://civitai.com/user/yanaginaginagi872/models?sort=Newest&period=AllTime)
+- [RedRayz](https://civitai.com/user/RedRayz/models?sort=Newest&period=AllTime)
+- [nuko_masshigura](https://civitai.com/user/nuko_masshigura/models?sort=Newest&period=AllTime)
+- [kusikatu](https://civitai.com/user/kusikatu/models?sort=Newest&period=AllTime)
+- [doll774](https://civitai.com/user/doll774/models?sort=Newest&period=AllTime)
+- [K4gtuTi](https://civitai.com/user/K4gtuTi/models?sort=Newest&period=AllTime)
+- [am7coffeelove](https://civitai.com/user/am7coffeelove/models?sort=Newest&period=AllTime)

@@ -14,6 +14,9 @@ EasySdxlWebUi は Stable Diffusion Web UI のインストールと初期設定�
 - `output/`: 生成画像が保存されるフォルダです。
 - `output-grid/`: 複数枚の生成画像を並べたグリッド画像が保存されるフォルダです。
 - [`SdxlWebUi/`](#sdxlwebui-フォルダ): EasySdxlWebUi 本体のフォルダです。
+- `DownloadAll.bat`: [`Download/`](#download-フォルダ) の追加でダウンロードするファイルを、ほぼ全てダウンロードします。
+	- 最後に `Download/Lora/PonyNote.bat` の操作が必要になります。
+	- 手動でのダウンロードが必要な `Download/Tagger/e621-v3-20221117-sgd-e32.bat` はダウンロードしません。
 - `ImageViewer.bat`: 生成画像をリアルタイムに好きなサイズで画面に表示できる [画像ビューア](https://github.com/Zuntan03/GenImageViewer) です。
 - `LamaCleanerCpu.bat`: [手指などの画像の修正に便利な LamaCleaner](https://twitter.com/Zuntan03/status/1660197068143747077) を CPU で起動します。
 	- 画像生成や学習で GPU を使用していても利用できますが、画像の修正が遅くなります。
