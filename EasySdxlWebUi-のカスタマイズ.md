@@ -80,12 +80,12 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
     "hires_fix_show_prompts": true,
 ```
 
-<!-- Refiner などで 2つのモデルを使用する場合は、次の設定で動作が快適になる可能性があります。  
+Refiner などで 2つのモデルを使用する場合は、次の設定で動作が快適になる可能性があります。  
 メインメモリが 16GB以下の環境だと動作が逆に重くなるかもしれません。
 
 ```
     "sd_checkpoints_limit": 2,
-``` -->
+```
 
 
 ### `config.json` の変更差分で項目と設定値を調べる
