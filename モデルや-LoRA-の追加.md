@@ -5,7 +5,7 @@ EasySdxlWebUi にモデルや LoRA を追加し、メタ情報を付与したり
 Hugging Face や Mega などから手動でダウンロードしたモデルや LoRA は、モデルは `SdxlWebUi/Model/` 以下に、LoRA は `SdxlWebUi/Lora/` 以下に置くことで利用できます。  
 お好みのサブフォルダの中に置くこともできます。
 
-**`Download/` 以下にはモデルや多数の LoRA を Hugging Face などからダウンロードする bat ファイルがありますのでご利用ください。**
+**`Download/` 以下にはモデルや多数の LoRA を Hugging Face などからダウンロードする bat ファイルがありますのでご利用ください。**  
 
 bat でダウンロードできるモデル
 
@@ -13,7 +13,6 @@ bat でダウンロードできるモデル
 - [SwampMachine](https://civitai.com/models/286574)
 - [ebara_pony_1](https://huggingface.co/tsukihara/xl_model)
 - [RumbleXL](https://civitai.com/models/296650)
-- [Hassaku XL](https://civitai.com/models/140272)
 
 bat でダウンロードできる LoRA 集
 
@@ -22,6 +21,8 @@ bat でダウンロードできる LoRA 集
 - [月須和・那々](https://note.com/2vxpswa7/n/n046c3e928f1e)
 - [MayonakaManic](https://huggingface.co/MayonakaManic/LoRA/tree/main/LECO)
 - [PonyXL Notes](https://rentry.org/ponyxl_loras_n_stuff)
+
+**`DownloadAll.bat` はすべてをダウンロードしますが、大量のストレージを消費しますのでご注意ください（数百GB オーダー）。**
 
 ## Civitai からモデルや LoRA を追加
 
@@ -90,15 +91,17 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 
 LoRA
 
-- [Styles for Pony Diffusion V6 XL (Not Artists styles)](https://civitai.com/models/264290)
-
-LoRA 作者
-
 - [ayasesuki](https://civitai.com/user/ayasesuki/models?sort=Newest&period=AllTime)
 - [yanaginaginagi872](https://civitai.com/user/yanaginaginagi872/models?sort=Newest&period=AllTime)
 - [RedRayz](https://civitai.com/user/RedRayz/models?sort=Newest&period=AllTime)
 - [nuko_masshigura](https://civitai.com/user/nuko_masshigura/models?sort=Newest&period=AllTime)
+- [markwatkin](https://civitai.com/user/markwatkin/models?sort=Newest&period=AllTime)
 - [kusikatu](https://civitai.com/user/kusikatu/models?sort=Newest&period=AllTime)
 - [doll774](https://civitai.com/user/doll774/models?sort=Newest&period=AllTime)
 - [K4gtuTi](https://civitai.com/user/K4gtuTi/models?sort=Newest&period=AllTime)
 - [am7coffeelove](https://civitai.com/user/am7coffeelove/models?sort=Newest&period=AllTime)
+- [10zen](https://civitai.com/user/10zen/models?sort=Newest&period=AllTime)
+- [FA770](https://civitai.com/user/FA770/models?sort=Newest&period=AllTime)
+- [meiyouzhuya](https://civitai.com/user/meiyouzhuya/models?sort=Newest&period=AllTime)
+- [phi_light](https://civitai.com/user/phi_light/models?sort=Newest&period=AllTime)
+- [Styles for Pony Diffusion V6 XL (Not Artists styles)](https://civitai.com/models/264290)
