@@ -87,6 +87,12 @@ Refiner などで 2つのモデルを使用する場合は、次の設定で動�
     "sd_checkpoints_limit": 2,
 ```
 
+a1111 版で fp8 を無効にします。
+
+```
+    "fp8_storage": "Disable",
+    "cache_fp16_weight": false,
+```
 
 ### `config.json` の変更差分で項目と設定値を調べる
 
