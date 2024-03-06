@@ -61,6 +61,13 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
     "localization": "None",
 ```
 
+起動時に Web ブラウザが自動的に立ち上がらないようにします。  
+`http://127.0.0.1:7860/` をブックマークして、Web ブラウザのウィンドウを残しつつ SdxlWebUi を頻繁に再起動する場合に使います。
+
+```
+    "auto_launch_browser": "Disable",
+```
+
 画像の保存場所を変更するには、以下のパスを書き換えて挿入します。
 
 ```
@@ -71,13 +78,6 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
     "outdir_img2img_grids": "../../output-grid",
     "outdir_save": "../../output",
     "outdir_init_images": "../../output",
-```
-
-`高解像度補助` でモデルやサンプラーを指定したり、異なるプロンプトを指定する UI を表示します。
-
-```
-    "hires_fix_show_sampler": true,
-    "hires_fix_show_prompts": true,
 ```
 
 Refiner などで 2つのモデルを使用する場合は、次の設定で動作が快適になる可能性があります。  
@@ -92,6 +92,13 @@ a1111 版で fp8 を無効にします。
 ```
     "fp8_storage": "Disable",
     "cache_fp16_weight": false,
+```
+
+`高解像度補助` でモデルやサンプラーを指定したり、異なるプロンプトを指定する UI を非表示にします。
+
+```
+    "hires_fix_show_sampler": false,
+    "hires_fix_show_prompts": false,
 ```
 
 ### `config.json` の変更差分で項目と設定値を調べる
