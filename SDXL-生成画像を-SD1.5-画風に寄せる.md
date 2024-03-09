@@ -52,7 +52,7 @@ SD1.5 用の LCM LoRA が手元にない場合は、`Download/Lora/SDXL-Lightnin
 画像リンク先の png には画像の生成情報が残してあります。
 
 生成情報で `高解像度補助` 用の `ノイズ除去強度` が ADetailer のバグ？で `Denoising strength: 0.4` となっていますが、`0.6` が設定値です。  
-`Denoising strength: 0.6` で生成しても、`ADetailer denoising strength: 0.4` がなぜか `Denoising strength: 0.4` にも生成情報として出力されています。
+`Denoising strength: 0.6` で生成しても、`ADetailer denoising strength: 0.4` がなぜか `Denoising strength: 0.4` にも生成情報として出力されているような気がします。
 
 Animagine の元絵  
 [![](./img/HF15/AnimagineOriginal.webp)](./img/HF15/AnimagineOriginal.png)
