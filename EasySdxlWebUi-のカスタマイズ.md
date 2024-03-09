@@ -1,6 +1,22 @@
 EasySdxlWebUi は様々な設定を、forge と a1111 の両方に設定できます。  
 **設定を Web UI の外側に保存しますので、Web UI 環境を気軽に再構築できます。**
 
+## Web UI のコマンドラインオプションを指定する
+
+Web UI の[コマンドラインオプション](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings) を指定するには、`SdxlWebUi-forge-AlwaysGpu.bat` をコピーして、ファイル内の `--always-gpu` を書き換えます。
+
+元）`SdxlWebUi-forge-AlwaysGpu.bat`
+```
+@echo off
+call %~dp0SdxlWebUi-forge.bat --always-gpu
+```
+
+書き換え例）`SdxlWebUi-forge-Listen7859.bat`
+```
+@echo off
+call %~dp0SdxlWebUi-forge.bat  --listen --port 7859
+```
+
 ## Web UI 起動時の生成パラメータを変更する
 
 EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagine XL 3.0 で LCM を使用する設定になっています。  
