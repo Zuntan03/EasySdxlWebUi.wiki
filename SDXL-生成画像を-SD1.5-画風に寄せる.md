@@ -41,8 +41,8 @@ SDXL で画像生成し、`高解像度補助` で SD1.5 を利用すること�
 
 - Lightning LoRA や LCM LoRA を利用する場合は、ADetailer のプロンプトを上書きする際にもLoRA を
 記載する必要があります。
-	- `<lora:sdxl_lightning_2step_lora:1> <lora:lcm-lora-sd15:1>` とすると、`高解像度補助` を SDXL モデルでする場合は Lightning LoRA が、SD1.5 モデル出する場合は LCM LoRA が使用されます。
-	- 余談ですが `{@seductive smile|evil smile|torogao|grin|disgust|ahegao}` のようにダイナミックプロンプトに `@` を付けると、顔を描画する際に [前から順番にプロンプトを使用します](https://github.com/adieyal/sd-dynamic-prompts/blob/main/docs/SYNTAX.md#cyclical-sampler)。
+	- `<lora:sdxl_lightning_2step_lora:1> <lora:lcm-lora-sd15:1>` とすると、`高解像度補助` を SDXL モデルにした場合は Lightning LoRA が、SD1.5 モデルにした場合は LCM LoRA が使用されます。
+	- 余談ですが `{@seductive smile|evil smile|torogao|grin|disgust|ahegao}` のようにダイナミックプロンプトに `@` を付けると、顔を描画する際に [前から順番にプロンプトを使用](https://github.com/adieyal/sd-dynamic-prompts/blob/main/docs/SYNTAX.md#cyclical-sampler) します。
 
 
 ## ギャラリー
