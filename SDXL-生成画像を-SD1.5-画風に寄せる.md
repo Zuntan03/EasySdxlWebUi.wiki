@@ -28,6 +28,7 @@ SDXL で画像生成し、`高解像度補助` で SD1.5 を利用すること�
 	- SDXL の画像生成では SD1.5 の LoRA は無視されるため、`<lora:lcm-lora-sd15:1>` のように SD1.5の LCM LoRA を合わせて指定して、`Prompt for hires fix pass.` の指定を省略することもできます。
 	- `Prompt for hires fix pass.` を別個に指定して、`newest` のような Animagine や Pony 用のプロンプトを SD1.5 では指定しないようにもできます。
 - `サンプリング方法` は Lightning LoRA を利用する場合は `SGMUniform` がついているサンプラーを選びます。
+- `アップスケーラー` は Latent 系以外で、`4x-UltraSharp` や `4x-AnimeSharp` などからお好みで。
 - `ノイズ除去強度` は SD1.5 の画風に寄せるために `0.5`～`0.6` と高めに設定しています。
 - `Hires checkpoint` では寄せたい画風の SD1.5 のモデルを指定します。
 - `Hires sampling method` では LCM LoRA を使う場合は、`LCM` や `LCM Karras` を選びます。
