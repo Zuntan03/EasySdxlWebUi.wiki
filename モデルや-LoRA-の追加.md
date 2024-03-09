@@ -88,6 +88,7 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 	- [AutismMix_pony](https://civitai.com/models/288584)
 	- [Js2Prony](https://civitai.com/models/280321)
 	- [Pony Diffusion for Anime](https://civitai.com/models/315596)
+	- [MomoiroPony](https://civitai.com/models/316882)
 
 LoRA
 

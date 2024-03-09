@@ -9,8 +9,8 @@
 	- **`WindowsによってPCが保護されました` と表示されたら、`詳細表示` から `実行` します。**
 2. ファイルの配布元を `Ctrl+Click` で確認して、問題がなければ `y` を入力します。
 3. しばらく待ってインストールが終わると、Web ブラウザに Stable Diffusion web UI が表示されます。
-	- 次回以降は `SdxlWebUi-forge.bat` で Stable Diffusion web UI を起動できます。  
-	また、`SdxlWebUi-Update-forge.bat` で SdxlWebUi を更新できます。
+	- **次回以降は `SdxlWebUi-forge.bat` で Stable Diffusion web UI を起動できます。**  
+	**また、`SdxlWebUi-Update-forge.bat` で SdxlWebUi を更新できます。**
 
 **インストールが完了したら、[Animagine で最初の画像生成](Animagine-%E3%81%A7%E6%9C%80%E5%88%9D%E3%81%AE%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90) に進みます。**
 
