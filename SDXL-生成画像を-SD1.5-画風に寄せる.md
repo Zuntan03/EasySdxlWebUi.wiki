@@ -18,6 +18,7 @@ SDXL で画像生成し、`高解像度補助` で SD1.5 を利用すること�
 ## SDXL 画像生成からの SD1.5 `高解像度補助`
 
 今回は Animagine + Lightning LoRA で生成した画像を、SD1.5 モデル + LCM LoRA の `高解像度補助` で画風を寄せてみます。  
+SD1.5 用の LCM LoRA が手元にない場合は、`Download/Lora/SDXL-Lightning.bat` で `SdxlWebUi/Lora/lcm/lcm-lora-sd15.safetensors` をダウンロードできます。  
 軽く試した範囲では、Pony 系でも問題なく動作しています。
 
 ![](./img/HF15/Setting.png)
