@@ -33,7 +33,7 @@ SD1.5 用の LCM LoRA が手元にない場合は、`Download/Lora/SDXL-Lightnin
 - `ノイズ除去強度` は SD1.5 の画風に寄せるために `0.5`～`0.6` と高めに設定しています。
 - `Hires checkpoint` では寄せたい画風の SD1.5 のモデルを指定します。
 - `Hires sampling method` では LCM LoRA を使う場合は、`LCM` や `LCM Karras` を選びます。
-- `Prompt for hires fix pass.` や `Negative prompt for hires fix pass.` では、`高解像度補助` 用のプロンプトを **LoRA も含めて** 指定できます。
+- `Prompt for hires fix pass.` や `Negative prompt for hires fix pass.` では、`高解像度補助` 用のプロンプトを **LoRA も含めて** 指定できます（し、空欄にして省略することもできます）。
 	- SD1.5 の LoRA では、とりあえず `<lora:flat2:-1>` は普通に使えました。
 - `CFGスケール` は画像生成と `高解像度補助` で、共通の値を指定しています。
 
