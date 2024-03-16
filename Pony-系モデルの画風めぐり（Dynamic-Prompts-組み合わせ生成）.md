@@ -25,9 +25,9 @@ Dynamic Prompts の組み合わせ生成で、Pony 系モデルの画風をめ�
 ![](./img/PSTY/Prompt.png)
 
 1. `Stable Diffusionのcheckpoint` で `Pony\ebara_pony_1.bakedVAE.safetensors` を選択します。
-1. `タグを選択` して `Pony Diffusion V6 XL` を選びます。
+1. `タグを選択` して `Pony Diffusion V6 XL` を選んでから、`XXX スタイル` をクリックします。
 1. `896x1152`（サイズはお好みで）を `生成` 左下の矢印ボタンで適用します。
-1. 同じように `XXX スタイル` と `Lightning 設定2` を適用します。
+1. 同じように `Lightning 設定2` を適用します。
 1. プロンプトとネガティブプロンプトが図のようになっていることを確認します。
 	- `__pony/note_xxx_style__` 以外のプロンプトは、**生成したい画像にあわせてお好みに変更してください**。
 		- **好みのプロンプトで画風を比較することで、印象が大きく変わりうります。**
