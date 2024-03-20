@@ -96,7 +96,7 @@ SdxlWebUi 内にある `Infinite image browsing` では、生成パラメータ�
 	- サンプル画像の場合は、`save` から `Animagine31Character` に移動します。
 1. 画像の一覧が表示され、画像をクリックすると詳細を確認できます。
 	- 画像の並び順は右上 `More` の `Sorting method` で `name ascending` などに変更できます。
-	![](./img/ACHR/BrowseImage.png)
+	![](./img/ACHR/BrowseImage.webp)
 1. 右上 `Search` の `Image Search` に移動します。
 1. `Image Search` にある `Generate index for search image` ボタンをクリックして、インデックスの生成完了までしばらく待ちます。
 1. 以降は左側で検索条件を指定すると、右側に条件に一致する画像の一覧が表示されます。
