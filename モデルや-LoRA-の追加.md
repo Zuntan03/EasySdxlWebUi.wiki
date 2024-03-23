@@ -99,6 +99,7 @@ LoRA
 - [markwatkin](https://civitai.com/user/markwatkin/models?sort=Newest&period=AllTime)
 - [kusikatu](https://civitai.com/user/kusikatu/models?sort=Newest&period=AllTime)
 - [doll774](https://civitai.com/user/doll774/models?sort=Newest&period=AllTime)
+- [markwatkin](https://civitai.com/user/18bain_aiart/models?sort=Newest&period=AllTime)
 - [K4gtuTi](https://civitai.com/user/K4gtuTi/models?sort=Newest&period=AllTime)
 - [am7coffeelove](https://civitai.com/user/am7coffeelove/models?sort=Newest&period=AllTime)
 - [10zen](https://civitai.com/user/10zen/models?sort=Newest&period=AllTime)
