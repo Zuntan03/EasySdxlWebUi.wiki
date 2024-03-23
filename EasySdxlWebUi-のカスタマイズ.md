@@ -77,13 +77,6 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
     "localization": "None",
 ```
 
-起動時に Web ブラウザが自動的に立ち上がらないようにします。  
-`http://127.0.0.1:7860/` をブックマークして、Web ブラウザのウィンドウを残しつつ SdxlWebUi を頻繁に再起動する場合に使います。
-
-```
-    "auto_launch_browser": "Disable",
-```
-
 画像の保存場所を変更するには、以下のパスを書き換えて挿入します。
 
 ```

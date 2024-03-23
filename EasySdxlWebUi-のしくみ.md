@@ -28,6 +28,8 @@ EasySdxlWebUi は Stable Diffusion Web UI のインストールと初期設定�
 - `SdxlWebUi-forge-AlwaysGpu.bat`: `SdxlWebUi-forge.bat` を `--always-gpu` オプション付きで起動します。
 	- 起動オプションの指定サンプルを兼ねています。  
 	必要に応じてこのファイルをコピーして、起動オプションを変更してください。
+- `SdxlWebUi-forge-DisableAutoLaunch.bat`: `SdxlWebUi-forge.bat` をブラウザ自動表示を無効にして起動します。
+	- a1111 でも無効にしたい場合は、このファイルをコピーして `forge` を `a1111` に書き換えてください。
 - `SdxlWebUi-Update-a1111.bat`: a1111 を更新します。
 - `SdxlWebUi-Update-forge.bat`: forge を更新します。
 
