@@ -1,5 +1,7 @@
 
-[Animagine XL 3.1](https://huggingface.co/cagliostrolab/animagine-xl-3.1) では [大幅に増えた組み込みキャラ](https://github.com/Zuntan03/EasySdxlWebUi/wiki/Animagine-%E5%85%A8%E3%82%AD%E3%83%A3%E3%83%A9%E7%94%BB%E5%83%8F%E3%81%AE%E7%94%9F%E6%88%90) の同作品カップリング画像を、プロンプトだけで簡単に生成できます。
+[Animagine XL 3.1](https://huggingface.co/cagliostrolab/animagine-xl-3.1) で [大幅に増えた組み込みキャラ](https://github.com/Zuntan03/EasySdxlWebUi/wiki/Animagine-%E5%85%A8%E3%82%AD%E3%83%A3%E3%83%A9%E7%94%BB%E5%83%8F%E3%81%AE%E7%94%9F%E6%88%90) の同作品カップリング画像を、プロンプトだけで簡単に生成します。
+
+![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/All.webp)
 
 ## 生成方法
 
@@ -24,33 +26,37 @@
 |![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/kon-0.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/kon-1.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/kon-2.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/kon-3.png)|
 |-|-|-|-|
 
-他の設定は通常の Animagine XL の画像生成と変わりません。  
-好みに合わせてプロンプトの組み換えやパラメータの調整をしてください。
+プロンプト以外の生成パラメータは [Animagine XL 3.1 ボタンセットの `LCM 設定`](https://github.com/Zuntan03/EasySdxlWebUi/wiki/Animagine-%E5%85%A8%E3%82%AD%E3%83%A3%E3%83%A9%E7%94%BB%E5%83%8F%E3%81%AE%E7%94%9F%E6%88%90#%E7%94%BB%E5%83%8F%E3%81%AE%E7%94%9F%E6%88%90) を元にしており、通常の Animagine XL の画像生成と変わりません。
 
-## 注意点
-
-- キャラを必ず書き分けられるわけでは有りませんが、手間のかからない生成手法の中では高打率です。
-	- 領域を指定しないため、構図を制限しません。
-	- インペイントによる書き分けのような手間が掛かりません。
-- キャラのサイズ差は、`size difference` を添えたりしつつもガチャになります。
-- 3キャラ以上はガチャになります。
-- 組み込みキャラの中でも再現度合いに差があります。
-	- キャラの影響力の強さや相性により、キャラの混ざりやすさが異なります。
-	- 精度を高めたい方は、プロンプトや LoRA や拡張機能での補助も検討ください。
-
-## 生成サンプル
-
-画像には生成情報が含まれていますので、WebUI の `PNG内の情報を表示` でパラメータを確認できます。
-
-生成パラメータは [Animagine XL 3.1 ボタンセットの `LCM 設定`](https://github.com/Zuntan03/EasySdxlWebUi/wiki/Animagine-%E5%85%A8%E3%82%AD%E3%83%A3%E3%83%A9%E7%94%BB%E5%83%8F%E3%81%AE%E7%94%9F%E6%88%90#%E7%94%BB%E5%83%8F%E3%81%AE%E7%94%9F%E6%88%90) を元にしています。
+![](./img/ACUP/Settings.png)
 
 - 2キャラを並べるために `幅` を `1152` に増やしています。
 - ポジティブプロンプトはキャラプロンプトに `LCM 設定` の `masterpiece, best quality, very aesthetic, absurdres, <lora:lcm-animagine-3:1>` に加えて、変化を出すために次のプロンプトのどれかを付け加えています。
 	- `spring`, `summer`, `autumn`, `winter`, `bed`, `classroom`, `Shibuya street`, `shopping mall`, ` `
-- サンプル画像は加工もアップスケールも ADetailer もナシですので、品質向上の余地があります。
+	- `{@spring|…|}` の表記は [Dynamic Prompt を前から順に選びます](https://github.com/adieyal/sd-dynamic-prompts/blob/main/docs/SYNTAX.md#cyclical-sampler)。
+- バッチサイズを `9` にしていますが、`1` でも問題ありません。
+	- アップスケールや ADetalier のために後で再生成したい場合は、再現が楽な `1` のほうが良いかもしれません。
+- NSFW を抑えるために、ネガティブプロンプトの先頭に `nsfw` を入れています。  
+ネガティブに `nsfw` を入れずに、通常のプロンプトに `[Rating] expl` を入れると反転します。
 
-|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/kon-0.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/kon-1.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/kon-2.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/kon-3.png)|
-|-|-|-|-|
+
+好みに合わせてプロンプトの組み換えやパラメータの調整をしてください。
+
+## 注意点
+
+- キャラを必ず書き分けられるわけではありませんが、手間のかからない生成手法の中では高打率です。
+	- 領域を指定しないため、構図を制限しません。
+	- インペイントによる書き分けのような、加工の手間がありません。
+- キャラのサイズ差は、`size difference` を添えたりしつつもガチャになります。
+- 3キャラ以上はガチャになります。
+- 組み込みキャラの中でも再現度合いに差があります。
+	- キャラの影響力の強さや相性により、キャラの混ざりやすさが異なります。
+	- 精度を高めたい方は、プロンプトでの補助や LoRA や拡張機能の利用も検討ください。
+
+## 生成サンプル
+
+画像には生成情報が含まれていますので、WebUI の `PNG内の情報を表示` でパラメータを確認できます。  
+サンプル画像は加工もアップスケールも ADetailer もナシですので、品質向上の余地があります。
 
 |![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/sao.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/fullmetal.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/s_gate.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/one_punch.png)|
 |-|-|-|-|
