@@ -58,6 +58,9 @@
 画像には生成情報が含まれていますので、WebUI の `PNG内の情報を表示` でパラメータを確認できます。  
 サンプル画像は加工もアップスケールも ADetailer もナシですので、品質向上の余地があります。
 
+|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/majo-0.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/majo-1.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/majo-2.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/majo-3.png)|
+|-|-|-|-|
+
 |![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/sao.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/fullmetal.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/s_gate.png)|![](https://yyy.wpx.jp/EasySdxlWebUi/ACUP/one_punch.png)|
 |-|-|-|-|
 
