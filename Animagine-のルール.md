@@ -5,6 +5,7 @@
 ![Prompting Guide](https://cagliostrolab.net/_astro/prompting-guide.c7755659_1Ko3PW.webp)
 - プロンプトの最初に 1girl か 1boy、キャラ名、作品名と並べます。
 	- `__animagine/character__` で公式のキャラリストからランダム指定ができます。
+	<!-- スプレッドシート 3.1 -->
 - プロンプトの真ん中で色々指定します。
 	- 手の姿勢は `waving`, `double v`, `v`, `pointing at viewer`, `hands up`, `rabbit pose`, `shushing`, `index finger raised` などで指定できます。
 	- 絵の年代は `newest`, `early`, `mid`, `late`, `oldest` で指定できます。
