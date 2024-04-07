@@ -12,11 +12,11 @@
 
 |waving|double v|
 |:--:|:--:|
-|![](./img/FXHG/waving.webp)|![](./img/FXHG/double_v.webp)|
+|[![](./img/FXHG/waving-4k.webp)](./img/FXHG/waving.webp)|[![](./img/FXHG/double_v-4k.webp)](./img/FXHG/double_v.webp)|
 
 |rabbit pose|pointing at viewer|
 |:--:|:--:|
-|![](./img/FXHG/rabbit_pose.webp)|![](./img/FXHG/pointing_at_viewer.webp)|
+|[![](./img/FXHG/rabbit_pose-4k.webp)](./img/FXHG/rabbit_pose.webp)|[![](./img/FXHG/pointing_at_viewer-4k.webp)](./img/FXHG/pointing_at_viewer.webp)|
 
 
 Fixhands LoRA は [Pony でも効くそうです](https://note.com/magic_speller/n/ndde562a20354)。
