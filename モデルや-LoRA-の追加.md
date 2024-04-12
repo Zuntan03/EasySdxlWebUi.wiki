@@ -9,10 +9,11 @@ Hugging Face や Mega などから手動でダウンロードしたモデルや 
 
 bat でダウンロードできるモデル
 
-- [gnome power!!!](https://civitai.com/models/289041)
 - [SwampMachine](https://civitai.com/models/286574)
 - [ebara_pony_1](https://huggingface.co/tsukihara/xl_model)
+- [7th Anime XL](https://huggingface.co/syaimu/7th_Layer_XL)
 - [RumbleXL](https://civitai.com/models/296650)
+- [Zipang XL](https://huggingface.co/deadman44/SDXL_Photoreal_Merged_Models)
 
 bat でダウンロードできる LoRA 集
 
@@ -78,6 +79,8 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 
 ### モデルと LoRA 作者の Civitai リンク
 
+[作者ランキング](https://civitai.com/leaderboard/overall)
+
 モデル
 
 - Animagine 系
@@ -89,6 +92,10 @@ Civitai で気になるモデルや LoRA を見つけたら、Civitai Helper で
 	- [Js2Prony](https://civitai.com/models/280321)
 	- [Pony Diffusion for Anime](https://civitai.com/models/315596)
 	- [MomoiroPony](https://civitai.com/models/316882)
+	- [real pony](https://civitai.com/models/365041)
+	- [Copycat](https://civitai.com/models/316174)
+	- [copycat-PVC](https://civitai.com/models/392715)
+	- [7th anime XL-Pony A](https://civitai.com/models/395554)
 
 LoRA
 
