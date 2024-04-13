@@ -7,6 +7,8 @@
 1. [Install-EasySdxlWebUi-forge.bat](https://github.com/Zuntan03/EasySdxlWebUi/raw/main/SdxlWebUi/setup/Install-EasySdxlWebUi-forge.bat) を右クリックから保存して、インストール先のフォルダで実行します。  
  **インストール先のフォルダは、スペースを含まない英数字のみの浅いパス (`C:\EasySdxlWebUi\` など) にしてください。**
 	- **`WindowsによってPCが保護されました` と表示されたら、`詳細表示` から `実行` します。**
+	- a1111 版を先にインストールしたい場合は [Install-EasySdxlWebUi-a1111.bat](https://github.com/Zuntan03/EasySdxlWebUi/raw/main/SdxlWebUi/setup/Install-EasySdxlWebUi-a1111.bat) をご利用ください。
+		- どちらを先にインストールしても、forge と a1111 の両方をインストールできます。
 2. ファイルの配布元を `Ctrl+Click` で確認して、問題がなければ `y` を入力します。
 3. しばらく待ってインストールが終わると、Web ブラウザに Stable Diffusion web UI が表示されます。
 	- **次回以降は `SdxlWebUi-forge.bat` で Stable Diffusion web UI を起動できます。**  
