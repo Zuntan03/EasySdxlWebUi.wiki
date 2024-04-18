@@ -13,6 +13,8 @@
 3. しばらく待ってインストールが終わると、Web ブラウザに Stable Diffusion web UI が表示されます。
 	- **次回以降は `SdxlWebUi-forge.bat` で Stable Diffusion web UI を起動できます。**  
 	**また、`SdxlWebUi-Update-forge.bat` で SdxlWebUi を更新できます。**
+	- **ブラウザの自動起動でまれに操作不能となる不具合があります。**  
+**`SdxlWebUi-forge-DisableAutoLaunch.bat` で起動し、[http://localhost:7860/](http://localhost:7860/) をブックマークして手動で開くことで回避できます。**
 
 **インストールが完了したら、[Animagine で最初の画像生成](Animagine-%E3%81%A7%E6%9C%80%E5%88%9D%E3%81%AE%E7%94%BB%E5%83%8F%E7%94%9F%E6%88%90) に進みます。**
 
