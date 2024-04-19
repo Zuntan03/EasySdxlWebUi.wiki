@@ -39,7 +39,7 @@ EasySdxlWebUi の起動時の設定は、ロースペック PC 向けに Animagi
 **`txt2img/` を `img2img/` に変更して追加すると、`img2img` タブの設定も変更できます。**
 
 ```
-    "txt2img/Sampling method/value": " Euler a",
+    "txt2img/Sampling method/value": "Euler a",
     "txt2img/Sampling steps/value": 16,
     "txt2img/Width/value": 896,
     "txt2img/Height/value": 1152,
