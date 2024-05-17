@@ -60,10 +60,12 @@ call %~dp0SdxlWebUi-forge.bat --always-offload-from-vram --cuda-malloc --cuda-st
 
 ## ふたつのモデルを利用する設定
 
-`設定` の `Stable Diffusion` を次のようにすると、ふたつのモデルを高速に扱えます。  
-**ただし、メインメモリが 32GB 未満であったり、他のプロセスでメインメモリを消費していたりすると、動作が遅くなったり不安定になったりする場合があります。**
+`設定` の `Stable Diffusion` を以下のようにすると、ふたつのモデルを高速に扱えます。  
+下 2つの設定が変更されていないかも確認ください。  
 
 ![](./img/SFRG/Setting.png)
+
+**ただし、メインメモリが 32GB 未満であったり、他のプロセスでメインメモリを消費していたりすると、動作が遅くなったり不安定になったりする場合があります。**
 
 デフォルトでは `Maximum number of checkpoints loaded at the same time` が `1` になっています。  
 `SdxlWebUi/config.json` に `sd_checkpoints_limit` の行を以下のように書き加えると、次回起動時から `2` になります。
