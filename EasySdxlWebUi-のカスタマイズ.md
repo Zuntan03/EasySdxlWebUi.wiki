@@ -116,6 +116,12 @@ a1111 版で fp8 を無効にします。
     "hires_fix_show_prompts": false,
 ```
 
+Pony 系モデルの利用時にサジェストを Danbooru タグでなく e621 タグにします。
+
+```
+    "tac_tagFile": "e621.csv",
+```
+
 ### `config.json` の変更差分で項目と設定値を調べる
 
 次の手順で `config.json` の変更差分から、`SdxlWebUi/config.json` に挿入する項目と設定値を簡単に調べられます。
