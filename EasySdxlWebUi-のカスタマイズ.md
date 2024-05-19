@@ -116,11 +116,18 @@ a1111 版で fp8 を無効にします。
     "hires_fix_show_prompts": false,
 ```
 
-Pony 系モデルの利用時にサジェストを Danbooru タグでなく e621 タグにします。
+Pony 系モデルの利用時に、タグの入力補完を Danbooru タグでなく e621 タグにします。
 
 ```
     "tac_tagFile": "e621.csv",
 ```
+
+元の Danbooru タグに戻したい場合は `danbooru.csv` を指定します。
+
+```
+    "tac_tagFile": "danbooru.csv",
+```
+
 
 ### `config.json` の変更差分で項目と設定値を調べる
 
