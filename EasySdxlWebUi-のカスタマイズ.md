@@ -102,11 +102,10 @@ Refiner などで 2つのモデルを使用する場合は、次の設定で動�
     "lora_in_memory_limit": 2,
 ```
 
-a1111 版で fp8 を無効にします。
+a1111 版で fp8 を有効にします。
 
 ```
-    "fp8_storage": "Disable",
-    "cache_fp16_weight": false,
+    "fp8_storage": "Enable for SDXL",
 ```
 
 `高解像度補助` でモデルやサンプラーを指定したり、異なるプロンプトを指定する UI を非表示にします。
