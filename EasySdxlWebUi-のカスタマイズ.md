@@ -102,7 +102,8 @@ Refiner などで 2つのモデルを使用する場合は、次の設定で動�
     "lora_in_memory_limit": 2,
 ```
 
-a1111 版で fp8 を有効にします。
+a1111 版で fp8 を有効にします。  
+a1111 で fp8 を有効にすると複数 LoRA 使用時に最後の LoRA 以外が効かない説があります(2024/05/21)。
 
 ```
     "fp8_storage": "Enable for SDXL",
