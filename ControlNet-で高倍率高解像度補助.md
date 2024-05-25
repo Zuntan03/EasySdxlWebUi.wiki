@@ -29,7 +29,7 @@ ControlNet の [anytest_v3](https://twitter.com/nana_tsukisuwa/status/1793674601
 	- `Download/ControlNet/controlnet852A.bat` でダウンロードできます。
 - `Hires-Fix Option` を `High res only` にします。
 - ControlNet とモデルに相性がある可能性があります。
-
+- 例は forge で試しています。a1111 の `高解像度補助` では VRAM 不足に陥る可能性があります。
 
 ## 気に入る画像を生成する
 
